@@ -115,6 +115,7 @@ After the patching process completes successfully, the generated files will be a
 
 ```text
 out_dir/
+path: /data/data/com.termux/files/home/NativeForgeRomPatcher/out_dir
 ```
 
 ### A. Root Module
