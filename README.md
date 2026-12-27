@@ -14,7 +14,7 @@ Upstream license attribution: [Jefino9488/FrameworkForgePatcher](https://github.
 
 ## Status & Compatibility
 
-NativeForgeRom is primarily designed for **Xiaomi HyperOS**. It has been tested on:
+NativeForgeRom is primarily designed for **Xiaomi HyperOS**. Version 1.0 has been tested successfully on:
 
 - **HyperOS 4 — Android 17**
 - **HyperOS 3 — Android 16**
@@ -49,10 +49,10 @@ NativeForgeRom supports two deployment approaches:
 
 Settings integration is optional. When the system Settings application is not patched, **Native Manager** can be used instead and requires root access.
 
-## Documentation
+## Guides
 
-- [Automatic Patcher Guide](docs/Automatic%20Patcher%20Guide.md) — setup, required input files, running the patcher, and replacing the generated files.
-- [Manual Patcher Guide](docs/Manual%20Patcher%20Guide.md) — manual framework and services patching, runtime files, and ROM integration.
+- [Automatic Patcher Guide](Guides/Automatic%20Patcher%20Guide.md) — setup, required input files, running the patcher, and replacing the generated files.
+- [Manual Patcher Guide](Guides/Manual%20Patcher%20Guide.md) — manual framework and services patching, runtime files, and ROM integration.
 
 ## License
 
