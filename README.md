@@ -88,7 +88,7 @@ The NativeForgeRom credit is an additional attribution request; it does not amen
 - [**Keybox Hub — hzzmonetvn**](https://github.com/hzzmonetvn/keyboxhub-web) — Keybox-related information and checks.
 - [**get_the_canary_miner — Vagelis1608**](https://github.com/Vagelis1608/get_the_canary_miner) — Android Canary build information retrieval.
 - [**Magisk / magiskpolicy — topjohnwu**](https://github.com/topjohnwu/Magisk) — SELinux policy inspection and modification.
-- **WSMALI, WDexSearcher, WDexUpdater, WArscTool — Ahmad Wael** — Independently developed utilities for Smali, DEX, and APK resource editing.
+- **WSMALI, WDexSearcher, WDexUpdater, WArscTool**
 - [**Apktool**](https://github.com/iBotPeaches/Apktool), [**smali / baksmali / dexlib2**](https://github.com/baksmali/smali), [**APKEditor**](https://github.com/REAndroid/APKEditor), and **zipalign** — APK and DEX processing/build tools.
 - [**KernelSU**](https://github.com/tiann/KernelSU), [**APatch**](https://github.com/bmax121/APatch), and [**Magisk**](https://github.com/topjohnwu/Magisk) — Root and module ecosystems considered for deployment compatibility.
 - [**ChatGPT — OpenAI**](https://chatgpt.com/) — AI-assisted research, Bulid and organized repo
