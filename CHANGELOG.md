@@ -24,11 +24,6 @@ First public release.
 - Background retrieval of remote configuration and device lists.
 - Independent per-source device-list caching and a 23-minute cache for Canary Miner endpoint configuration and fetched device lists.
 
-### Improvements
-- Reuse cached Canary Miner configuration and device lists while the 23-minute cache remains valid.
-- Preserve the last successfully saved remote endpoint values as fallback data.
-- Fetch selected PIF profile content through the download URL provided by the device-list response, separately from device-list retrieval.
-
 ### Compatibility
 Tested successfully on:
 - HyperOS 2 — Android 15
@@ -36,6 +31,4 @@ Tested successfully on:
 - HyperOS 4 — Android 17
 
 ### Notes
-- The 23-minute cache applies to Canary Miner endpoint configuration and device lists. It does not indicate a 23-minute cache for downloaded PIF profile contents or KeyboxHub responses.
-- Remote configuration is stored in `config/remote-config.json`. The current configuration provides the KeyboxHub verification API endpoint and the Canary Miner contents API base URL.
 - NativeForgeRom is primarily designed for Xiaomi HyperOS. Other Android systems have not been confirmed as tested.
