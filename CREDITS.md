@@ -31,6 +31,6 @@ NativeForgeRom acknowledges the projects, tools, and people listed below. These 
 - **zipalign** — APK alignment.
 - **KernelSU, APatch, and Magisk** — Android root and module ecosystems considered for deployment and packaging compatibility.
 
-## Development assistance
+## Assistance
 
 - **ChatGPT — OpenAI** — AI-assisted research, bulid and organized repo 
