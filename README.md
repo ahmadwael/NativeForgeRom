@@ -26,8 +26,8 @@ NativeForgeRom may work on other Android systems, but they have not been tested.
 
 - Do not patch the system's `Settings.apk`.
 - Instead, use the **`Native-Manager.apk`** application included in the project files under [Releases](https://github.com/ahmadwael/NativeForgeRom/releases).
-- Native Manager requires **root access** to work.
-- Use Native Manager to configure and customize NativeForgeRom settings.
+- NFR Manager requires **root access** to work.
+- Use NFR Manager to configure and customize NativeForgeRom settings.
 
 ## Features
 
@@ -38,7 +38,7 @@ NativeForgeRom may work on other Android systems, but they have not been tested.
 - **HMA (Hide My Apps):** Control application visibility through supported hiding and caller-visibility rules.
 - **Secure Flag Control:** Modify handling of secure-window restrictions related to screenshots and screen recording.
 - **Settings Integration:** Optional integration of NativeForgeRom controls into the system Settings application.
-- **Native Manager:** A separate application for managing supported features when Settings integration is not used.
+- **NFR Manager:** A separate application for managing supported features when Settings integration is not used.
 
 ## Deployment Methods
 
@@ -47,7 +47,7 @@ NativeForgeRom supports two deployment approaches:
 - **Inside ROM:** Apply the patches to an unpacked ROM and integrate the generated files into the system image.
 - **Root Module:** Package the generated components for installation through a supported root-module environment.
 
-Settings integration is optional. When the system Settings application is not patched, **Native Manager** can be used instead and requires root access.
+Settings integration is optional. When the system Settings application is not patched, **NFR Manager** can be used instead and requires root access.
 
 ## Guides
 
