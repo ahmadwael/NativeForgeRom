@@ -23,7 +23,7 @@ cd NativeForgeRomPatcher
 
 ## 2. Prepare Input Files
 
-Copy the required files into the `input_dir` folder.
+Copy the required files into the `input_dir` folder path:`/data/data/com.termux/files/home/NativeForgeRomPatcher/input_dir`
 
 The required files depend on the installation method you intend to use. See the Required Input Files section below.
 
@@ -176,7 +176,7 @@ Replace `path/to/yourUnpackedRomFolder/config` with the actual config directory 
 - `system_ext_file_contexts`
 - `system_ext_fs_config`
 
-Replace the corresponding files in your unpacked ROM with the generated files from `out_dir`.
+Replace the corresponding files in your unpacked ROM with the generated files from `out_dir`. path:`/data/data/com.termux/files/home/NativeForgeRomPatcher/out_dir`
 
 ### ART/ODEX Cleanup
 
