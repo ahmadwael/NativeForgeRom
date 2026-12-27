@@ -81,6 +81,7 @@ The NativeForgeRom credit is an additional attribution request; it does not amen
 - [**Play Integrity Fix [INJECT]**](https://github.com/jyotidwi/PlayIntegrityFix) — chiteroman, KOWX712 — PIF profile formats and spoofing concepts.
 - [**AlwaysStrong**](https://gitlab.com/Evokerr/AlwaysStrong) — Evokerr, JingMatrix, Enginex0, osm0sis, KOWX712 — Strong Integrity and keybox/attestation approaches.
 - [**TrickyStoreOSS — beakthoven**](https://github.com/beakthoven/TrickyStoreOSS) — KeyStore attestation behavior and implementation concepts; NativeForgeRom has an independent implementation.
+- [**TEESimulator — JingMatrix**](https://github.com/JingMatrix/TEESimulator) — KeyStore attestation behavior and implementation concepts; NativeForgeRom has an independent implementation.
 - [**resetprop-rs — Enginex0**](https://github.com/Enginex0/resetprop-rs) — Reference tooling for Android system-property operations.
 - **Obito (XdPreference Inject Module)** — XML preference injection into Android Settings.
 - [**Kaorios Toolbox — hzzmonetvn**](https://github.com/hzzmonetvn/Kaorios-Toolbox) — Android framework hook points and patching techniques.
