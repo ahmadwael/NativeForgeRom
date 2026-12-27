@@ -105,7 +105,7 @@ The script will ask you to:
     ✓ Equivalent to Core Patch from LSPosed
     ✓ Useful for getting MIUI Launcher running on POCO devices and for installing modified apps directly
 
-If you choose not to patch `Settings.apk`, you can use the included **`Native-Manager.apk`** application to customize NativeForge settings. Root access is required.
+If you choose not to patch `Settings.apk`, you can use the included **`NFR-Manager.apk`** application to customize NativeForge settings. Root access is required.
 
 > Important: Follow the script's output and instructions throughout the patching process.
 
