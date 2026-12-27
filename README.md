@@ -25,7 +25,7 @@ NativeForgeRom may work on other Android systems, but they have not been tested.
 **For users who want to test NativeForgeRom on systems other than HyperOS:**
 
 - Do not patch the system's `Settings.apk`.
-- Instead, use the **`Native-Manager.apk`** application included in the project files under [Releases](https://github.com/ahmadwael/NativeForgeRom/releases).
+- Instead, use the **`NFR-Manager.apk`** application included in the project files under [Releases](https://github.com/ahmadwael/NativeForgeRom/releases).
 - NFR Manager requires **root access** to work.
 - Use NFR Manager to configure and customize NativeForgeRom settings.
 
