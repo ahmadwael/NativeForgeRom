@@ -1,11 +1,11 @@
 # NativeForgeRom
 
-**Advanced Android Framework Modification, Spoofing & ROM Patching Toolkit**
+**NativeForgeRom — Android Framework & System Modification Toolkit**
 
 Developed by **[Ahmad Wael](https://github.com/ahmadwael)**  
 Repository: [ahmadwael/NativeForgeRom](https://github.com/ahmadwael/NativeForgeRom)
 
-NativeForgeRom is a toolkit for modifying Android framework and system components to customize selected system behaviors. It combines framework-level patches, runtime components, and configuration tools in a single patching workflow.
+NativeForgeRom is a toolkit for modifying Android framework and system components to customize selected system behaviors. It integrates framework-level patches, runtime components, and configuration tools into a unified patching workflow, providing a structured approach to system-level customization across supported HyperOS versions.
 
 NativeForgeRom is an independently maintained derivative project based on **FrameworkForgePatcher**, originally created by **[Jefino9488](https://github.com/Jefino9488)**.
 
