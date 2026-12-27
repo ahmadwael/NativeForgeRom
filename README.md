@@ -90,6 +90,6 @@ The NativeForgeRom credit is an additional attribution request; it does not amen
 - **WSMALI, WDexSearcher, WDexUpdater, WArscTool — Ahmad Wael** — Independently developed utilities for Smali, DEX, and APK resource editing.
 - [**Apktool**](https://github.com/iBotPeaches/Apktool), [**smali / baksmali / dexlib2**](https://github.com/baksmali/smali), [**APKEditor**](https://github.com/REAndroid/APKEditor), and **zipalign** — APK and DEX processing/build tools.
 - [**KernelSU**](https://github.com/tiann/KernelSU), [**APatch**](https://github.com/bmax121/APatch), and [**Magisk**](https://github.com/topjohnwu/Magisk) — Root and module ecosystems considered for deployment compatibility.
-- [**ChatGPT — OpenAI**](https://chatgpt.com/) — AI-assisted research, debugging, and development support.
+- [**ChatGPT — OpenAI**](https://chatgpt.com/) — AI-assisted research, Bulid and organized repo
 
 For complete credits, source links, and details about how each project or tool was used, see [CREDITS.md](CREDITS.md).
