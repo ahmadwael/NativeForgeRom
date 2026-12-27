@@ -582,19 +582,19 @@ Insert the NativeForge preference immediately after the opening `PreferenceCateg
 
 ```xml
 <com.android.settingslib.miuisettings.preference.Preference
-    android:key="device_spoof_pif_settings"
+    android:key="nativeforgerom_settings"
     android:title="NativeForge Settings"
     android:summary="Manage PIF, Play Integrity, Bootloader spoof, App spoofing, and HMA"
     android:fragment="com.android.settings.NativeForge.SpoofSettingsFragment"
     settings:showRightArrow="true"/>
 ```
 
-### 6.2 Add `device_spoof_pif_settings.xml`
+### 6.2 Add `nativeforgerom_settings.xml`
 
-Add the file `device_spoof_pif_settings.xml` to the Settings APK resource directory:
+Add the file `nativeforgerom_settings.xml` to the Settings APK resource directory:
 
 ```text
-res/xml/device_spoof_pif_settings.xml
+res/xml/nativeforgerom_settings.xml
 ```
 
 ### 6.3 Update `resources.arsc`
@@ -604,13 +604,13 @@ Register the new XML resource in `resources.arsc`.
 In the `xml` section, add the resource path:
 
 ```xml
-<path name="device_spoof_pif_settings">res/xml/device_spoof_pif_settings.xml</path>
+<path name="nativeforgerom_settings">res/xml/nativeforgerom_settings.xml</path>
 ```
 
 In `type-info`, add an entry for the same resource name and assign the next available resource ID according to the existing ID sequence:
 
 ```xml
-<entry id="0x7xxxxxxxx" name="device_spoof_pif_settings" />
+<entry id="0x7xxxxxxxx" name="nativeforgerom_settings" />
 ```
 
 The ID above is a placeholder. Determine the correct ID from the target APK's existing resource entries and maintain the resource ID sequence; do not copy the placeholder literally.
