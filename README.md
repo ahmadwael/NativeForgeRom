@@ -40,6 +40,28 @@ NativeForgeRom may work on other Android systems, but they have not been tested.
 - **Settings Integration:** Optional integration of NativeForgeRom controls into the system Settings application.
 - **NFR Manager:** A separate application for managing supported features when Settings integration is not used.
 
+## Screenshots
+
+### NFR Manager
+
+The standalone manager interface for configuring NativeForgeRom features.
+
+<p align="center">
+  <img src="screenshots/manager-master-device.jpg" width="30%" alt="NFR Manager — Master Switch and Device Profile" />
+  <img src="screenshots/manager-keybox.jpg" width="30%" alt="NFR Manager — Hardware Keystore" />
+  <img src="screenshots/manager-app-spoofing-hma.jpg" width="30%" alt="NFR Manager — App Spoofing and HMA" />
+</p>
+
+### NativeForgeRom Settings Integration
+
+NativeForgeRom controls integrated directly into the system Settings application.
+
+<p align="center">
+  <img src="screenshots/settings-master-device.jpg" width="30%" alt="Settings Integration — Master Switch and Device Profile" />
+  <img src="screenshots/settings-keybox-spoofing.jpg" width="30%" alt="Settings Integration — Keybox and App Spoofing" />
+  <img src="screenshots/settings-hma.jpg" width="30%" alt="Settings Integration — HMA" />
+</p>
+
 ## Deployment Methods
 
 NativeForgeRom supports two deployment approaches:
