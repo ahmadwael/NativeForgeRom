@@ -497,7 +497,54 @@ return-void
 
 For all four methods, ensure the referenced local registers exist, and use a unique label within each method.
 
-## 5. Patch Settings.apk
+## 5. ART/ODEX Cleanup
+
+After replacing the modified JAR files, delete the corresponding ART/ODEX cache and metadata files listed below if they exist.
+
+Check the following directories and their subdirectories:
+
+- `system/framework`
+- `system/framework/arm`
+- `system/framework/arm64`
+- `system/framework/oat`
+- `system_ext/framework`
+- `system_ext/framework/oat`
+
+**Framework**
+
+```text
+framework.jar.fsv_meta
+framework.jar.prof
+framework.jar.prof.fsv_meta
+boot-framework.odex
+boot-framework.vdex
+boot-framework.oat
+boot-framework.art
+boot-framework.odex.fsv_meta
+boot-framework.vdex.fsv_meta
+boot-framework.oat.fsv_meta
+boot-framework.art.fsv_meta
+```
+
+**Services**
+
+```text
+services.jar.fsv_meta
+services.jar.prof
+services.jar.prof.fsv_meta
+services.odex
+services.vdex
+services.oat
+services.art
+services.odex.fsv_meta
+services.vdex.fsv_meta
+services.oat.fsv_meta
+services.art.fsv_meta
+```
+
+> **Important:** Delete only the listed cache and metadata files if they exist. Do not delete the original JAR files.
+
+## 6. Patch Settings.apk
 
 The Settings integration requires modifying the existing Settings resources and importing the NativeForge Settings DEX.
 
@@ -515,7 +562,7 @@ The Settings integration requires modifying the existing Settings resources and 
     ✓ Equivalent to Core Patch from LSPosed
     ✓ Useful for getting MIUI Launcher running on POCO devices and for installing modified apps directly
 
-### 5.1 Modify `other_personal_settings.xml`
+### 6.1 Modify `other_personal_settings.xml`
 
 Open:
 
@@ -542,7 +589,7 @@ Insert the NativeForge preference immediately after the opening `PreferenceCateg
     settings:showRightArrow="true"/>
 ```
 
-### 5.2 Add `device_spoof_pif_settings.xml`
+### 6.2 Add `device_spoof_pif_settings.xml`
 
 Add the file `device_spoof_pif_settings.xml` to the Settings APK resource directory:
 
@@ -550,7 +597,7 @@ Add the file `device_spoof_pif_settings.xml` to the Settings APK resource direct
 res/xml/device_spoof_pif_settings.xml
 ```
 
-### 5.3 Update `resources.arsc`
+### 6.3 Update `resources.arsc`
 
 Register the new XML resource in `resources.arsc`.
 
@@ -568,7 +615,7 @@ In `type-info`, add an entry for the same resource name and assign the next avai
 
 The ID above is a placeholder. Determine the correct ID from the target APK's existing resource entries and maintain the resource ID sequence; do not copy the placeholder literally.
 
-### 5.4 Import `classesSettings.dex`
+### 6.4 Import `classesSettings.dex`
 
 Import `classesSettings.dex` into the Settings APK.
 
@@ -576,7 +623,7 @@ This is the only DEX file that needs to be imported for the Settings integration
 
 After completing these steps, rebuild the Settings APK and use it in the ROM.
  
-## 6. Add NativeForge Runtime Files
+## 7. Add NativeForge Runtime Files
 
 Copy the matching files from the same NativeForge release into the ROM:
 
@@ -588,11 +635,11 @@ Copy the matching files from the same NativeForge release into the ROM:
 
 Use the exact file names shown above. These are the names used by the current patch script.
 
-## 7. SELinux and File Metadata
+## 8. SELinux and File Metadata
 
 Three changes are required to integrate `nativeforgehelper` into the ROM's SELinux policy and filesystem metadata.
 
-### 6.1 Update `precompiled_sepolicy`
+### 8.1 Update `precompiled_sepolicy`
 
 Use `MAGISKPOLICY` to add or modify the policy rule in the compiled `precompiled_sepolicy` so that it contains the following rule:
 
@@ -602,7 +649,7 @@ Use `MAGISKPOLICY` to add or modify the policy rule in the compiled `precompiled
 
 Verify the resulting policy with `MAGISKPOLICY --print-rules` and make sure the rule includes the permissions shown above.
 
-### 6.2 Modify `system_ext_sepolicy.cil`
+### 8.2 Modify `system_ext_sepolicy.cil`
 
 In the ROM's extracted `system_ext_sepolicy.cil`, find the existing rule beginning with:
 
@@ -618,7 +665,7 @@ Modify that existing rule so that it becomes exactly:
 
 This is a modification of the existing rule, not an additional rule. Do not leave the old rule alongside the modified one.
 
-### 6.3 Update ROM File Contexts and Filesystem Metadata
+### 8.3 Update ROM File Contexts and Filesystem Metadata
 
 In the extracted ROM's `system_ext_file_contexts`, add:
 
@@ -636,14 +683,14 @@ These entries ensure that the helper receives the required SELinux file context,
 
 No other SELinux policy or file-metadata changes are required for this integration.
 
-## 7. Finalize the ROM
+## 9. Finalize the ROM
 
 1. Rebuild `framework.jar` and `services.jar` after all Smali and DEX changes.
 2. Replace the corresponding files in the unpacked ROM.
 3. Copy the NativeForge runtime files to their destinations listed above.
 4. Apply the matching SELinux policy and file metadata changes.
 5. If you modified `Settings.apk`, place it in `system_ext/priv-app/Settings` and remove the old `system_ext/priv-app/Settings/oat` directory if it exists.
-6. Remove the relevant ART/ODEX cache and metadata files after replacing the framework JARs. Follow the **ART/ODEX Cleanup** list in the [Automatic Patcher Guide](Automatic%20Patcher%20Guide.md).
+6. Remove the relevant ART/ODEX cache and metadata files after replacing the framework JARs.
 7. Rebuild and flash the ROM using your normal ROM-building process.
 
 > **Warning:** These hooks are version- and ROM-dependent. Method bodies, register allocation, and class layouts can differ between Android builds. Verify every target method against the exact framework and services files you are patching, rebuild successfully, and keep a recoverable backup. Do not flash an unverified build.
