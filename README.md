@@ -14,7 +14,7 @@ Upstream license attribution: [Jefino9488/FrameworkForgePatcher](https://github.
 
 ## Status & Compatibility
 
-NativeForgeRom is primarily designed for **Xiaomi HyperOS**. Version 1.0 has been tested successfully on:
+NativeForgeRom is primarily designed for **Xiaomi HyperOS**. Has been tested successfully on:
 
 - **HyperOS 4 — Android 17**
 - **HyperOS 3 — Android 16**
