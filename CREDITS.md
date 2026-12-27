@@ -23,15 +23,6 @@ NativeForgeRom acknowledges the projects, tools, and people listed below. These 
 - **get_the_canary_miner — Vagelis1608** ([repository](https://github.com/Vagelis1608/get_the_canary_miner)) — Information retrieval from Android Canary builds.
 - **Magisk / magiskpolicy — topjohnwu** ([repository](https://github.com/topjohnwu/Magisk)) — SELinux policy inspection and modification tooling.
 
-## Tools developed by Ahmad Wael
-
-These tools were developed independently by Ahmad Wael before NativeForgeRom and are used as supporting utilities. They are not exclusive to this project.
-
-- **WSMALI (WaelOS Smali Tool)** — Smali editing with method/file targeting, ordered patch pipelines, relative block matching, placeholder capture and reuse, register adjustment, and method-body replacement.
-- **WDexSearcher** — Searches APK, JAR, DEX, and decoded DEX directories for classes, methods, opcodes, strings, and related references; can extract matching classes.
-- **WDexUpdater** — Adds or replaces classes inside DEX files.
-- **WArscTool** — Direct modification of APK `resources.arsc`, including resource updates and entry addition or deletion.
-
 ## Build and packaging tools
 
 - **Apktool** ([iBotPeaches/Apktool](https://github.com/iBotPeaches/Apktool)) — APK resource and manifest decoding/rebuilding.
@@ -42,4 +33,4 @@ These tools were developed independently by Ahmad Wael before NativeForgeRom and
 
 ## Development assistance
 
-- **ChatGPT — OpenAI** — AI-assisted research, technical discussion, debugging, and development support. It is not a runtime dependency of NativeForgeRom.
+- **ChatGPT — OpenAI** — AI-assisted research, bulid and organized repo 
