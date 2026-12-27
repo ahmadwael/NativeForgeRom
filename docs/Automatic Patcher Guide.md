@@ -4,7 +4,7 @@
 
 ## 1. Download and Setup
 
-1. Download `NativeForgePatcher.zip` from the [Releases page](https://github.com/ahmadwael/NativeForge/releases).
+1. Download `NativeForgeRomPatcher.zip` from the [Releases page](https://github.com/ahmadwael/NativeForge/releases).
 2. Open Termux and run the following commands:
 
 ```bash
@@ -12,11 +12,11 @@ termux-setup-storage
 ```
 
 ```bash
-unzip -oq /storage/emulated/0/Download/NativeForgePatcher.zip -d NativeForgePatcher && chmod -R +x NativeForgePatcher
+unzip -oq /storage/emulated/0/Download/NativeForgeRomPatcher.zip -d NativeForgeRomPatcher && chmod -R +x NativeForgeRomPatcher
 ```
 
 ```bash
-cd NativeForgePatcher
+cd NativeForgeRomPatcher
 ```
 
 > Make sure the ZIP file is located in your Android Download folder.
